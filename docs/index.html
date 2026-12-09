@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deterministic retail replenishment and order fulfillment planning in Rust.">
+  <title>Retail Workload Scheduler</title>
+  <style>
+    :root { color-scheme: light; font-family: system-ui, sans-serif; color: #17352b; background: #f3f7f2; }
+    body { max-width: 860px; margin: 0 auto; padding: 3rem 1.25rem; line-height: 1.65; }
+    header, section { background: #fff; border: 1px solid #dce8df; border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.2rem); letter-spacing: -.04em; }
+    h2 { margin-top: 0; color: #17654c; }
+    .eyebrow { color: #287c5b; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; }
+    code { background: #edf4ef; border-radius: 4px; padding: .12rem .35rem; }
+    a { color: #126d50; }
+    footer { padding: .5rem; color: #557064; }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">Retail operations · Rust</p>
+    <h1>Plan stock.<br>Fulfill with intent.</h1>
+    <p>A small, deterministic planning core for replenishment decisions and promise-aware order fulfillment.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Replenishment planning</h2>
+      <p>Combine unreserved on-hand units and inbound stock into an inventory position. Demand, lead time, and safety stock determine the reorder point; plans raise low positions by one additional day of expected demand.</p>
+    </section>
+    <section>
+      <h2>Order fulfillment</h2>
+      <p>Schedule complete orders by earliest promise day, priority, then stable ID. Each plan respects available SKU stock and a unit-capacity limit. Orders that cannot fit remain deferred rather than being partially consumed.</p>
+    </section>
+    <section>
+      <h2>Reliable by design</h2>
+      <p>Input validation, stable ordering, and checked inventory rules make repeated planning reproducible. The library has no clock, network, or persistence side effects.</p>
+      <p><a href="architecture.md">Read the architecture notes</a> · <a href="../README.md">Project README</a></p>
+    </section>
+  </main>
+  <footer>Planning output is advisory; reconcile fresh inventory and apply allocations atomically in the calling system.</footer>
+</body>
+</html>
