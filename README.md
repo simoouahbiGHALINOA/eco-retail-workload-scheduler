@@ -1,33 +1,55 @@
+<div align="center">
+
 # eco-retail-workload-scheduler
 
-A deterministic retail planning library for inventory replenishment and order fulfillment.
+**ECO-SYS | Retail Workload Scheduler**
 
-## Features
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler/blob/main/LICENSE)
+[![Technology: Rust](https://img.shields.io/badge/Technology-Rust-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler)
 
-- Calculates reorder points from average demand, lead time, safety stock, reservations, and inbound units.
-- Prioritizes whole-order fulfillment by promise day, priority, then order ID.
-- Reserves available stock and workload capacity as orders are scheduled; unfillable orders are deferred intact.
-- Rejects ambiguous identifiers and invalid stock/order quantities.
+</div>
 
-The planner is deterministic and side-effect free: it uses the supplied snapshots and does not access a clock, network, or external system.
+---
 
-## Run
+## Overview
+
+**eco-retail-workload-scheduler** is the ECO-SYS project for workload scheduling. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
+
+## Project layout
+
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
+
+## Development
+
+The primary implementation technology is **Rust**.
 
 ```powershell
-cargo run
+cargo test
 ```
 
-## Validate
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
 
-```powershell
-cargo fmt --all -- --check
-cargo clippy --all-targets -- -D warnings
-cargo test --all-targets
-cargo build --all-targets
-```
+## ECO-SYS integration
 
-## Architecture
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
 
-See [docs/architecture.md](docs/architecture.md) for the input model, planning rules, and edge-case behavior. A tailored project overview is available at [docs/index.html](docs/index.html).
+## License
 
-The Rust library has no runtime dependencies. GitHub Actions validates formatting, lint, tests, and build. A separate Pages workflow can deploy the static `docs/` site when run by the repository owner.
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler) | [README](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-retail-workload-scheduler/blob/main/LICENSE)
+
+</div>
