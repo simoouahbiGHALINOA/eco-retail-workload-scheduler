@@ -55,13 +55,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🛍️ 🛒 📅 ⏱️ 🧰 🥗 🐙 Retail Workload Scheduler
 
-**Retail Workload Scheduler** - Deterministic replenishment and order fulfillment planning with stock and capacity checks.
+**About:** Deterministic replenishment and order fulfillment planning with stock and capacity checks.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-retail-workload-scheduler/](https://simoouahbighalinoa.github.io/eco-retail-workload-scheduler/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
